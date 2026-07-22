@@ -596,7 +596,7 @@ html[data-theme="light"] .hero::after {
 .tech-marquee {
   position: relative;
   z-index: 1;
-  width: min(100% - 32px, var(--container));
+  width: min(calc(100% - 32px), var(--container));
   margin: 64px auto 0;
   overflow: hidden;
   color: var(--muted);
