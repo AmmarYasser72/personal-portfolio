@@ -625,6 +625,126 @@ html[data-theme="light"] .hero::after {
   }
 }
 
+.split,
+.process-grid {
+  display: grid;
+  gap: 44px;
+  align-items: start;
+}
+
+.feature-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.feature-grid article {
+  min-height: 210px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.14);
+  backdrop-filter: blur(18px);
+  transition:
+    border-color 180ms ease,
+    transform 180ms ease,
+    background 180ms ease;
+}
+
+.feature-grid article:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
+  background: var(--surface-strong);
+}
+
+.feature-grid article > span {
+  display: inline-flex;
+  margin-bottom: 30px;
+  color: var(--accent);
+  font-size: 0.86rem;
+  font-weight: 900;
+}
+
+.feature-grid h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+
+.feature-grid p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.96rem;
+}
+
+.process {
+  position: relative;
+  overflow: hidden;
+}
+
+.quality-list {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: quality;
+}
+
+.quality-list li {
+  position: relative;
+  display: grid;
+  gap: 7px;
+  min-height: 118px;
+  padding: 20px 22px 20px 70px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(18px);
+}
+
+.quality-list li::before {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--accent-ink);
+  background: var(--accent);
+  content: counter(quality);
+  counter-increment: quality;
+  font-size: 0.9rem;
+  font-weight: 900;
+}
+
+.quality-list strong {
+  color: var(--text);
+  font-size: 1.06rem;
+}
+
+.quality-list span {
+  color: var(--muted);
+  font-size: 0.96rem;
+}
+
+@media (min-width: 700px) {
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 980px) {
+  .split,
+  .process-grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 70px;
+  }
+}
+
 @media (min-width: 760px) {
   .hero h1 {
     font-size: 4.4rem;
