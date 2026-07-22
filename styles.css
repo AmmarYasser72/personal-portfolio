@@ -115,7 +115,7 @@ button:disabled {
 }
 
 .container {
-  width: min(100% - 32px, var(--container));
+  width: min(calc(100% - 32px), var(--container));
   margin-inline: auto;
 }
 
@@ -1108,7 +1108,7 @@ html[data-theme="light"] .form-status.is-error {
 
 @media (min-width: 760px) {
   .container {
-    width: min(100% - 48px, var(--container));
+    width: min(calc(100% - 48px), var(--container));
   }
 
   .section-pad {
