@@ -115,7 +115,8 @@ button:disabled {
 }
 
 .container {
-  width: min(calc(100% - 32px), var(--container));
+  width: calc(100% - 32px);
+  max-width: var(--container);
   margin-inline: auto;
 }
 
@@ -540,7 +541,8 @@ html[data-theme="light"] .hero::after {
 
 .hero-visual {
   position: relative;
-  width: min(100%, 430px);
+  width: 100%;
+  max-width: 430px;
   margin-inline: auto;
   padding: 8px;
   border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--border));
@@ -596,7 +598,8 @@ html[data-theme="light"] .hero::after {
 .tech-marquee {
   position: relative;
   z-index: 1;
-  width: min(calc(100% - 32px), var(--container));
+  width: calc(100% - 32px);
+  max-width: var(--container);
   margin: 64px auto 0;
   overflow: hidden;
   color: var(--muted);
@@ -1108,7 +1111,7 @@ html[data-theme="light"] .form-status.is-error {
 
 @media (min-width: 760px) {
   .container {
-    width: min(calc(100% - 48px), var(--container));
+    width: calc(100% - 48px);
   }
 
   .section-pad {
