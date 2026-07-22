@@ -5,12 +5,425 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Ammar Yasser portfolio - React, full-stack systems, AI-enabled applications, and GitHub projects."
+      content="Ammar Yasser portfolio with responsive case studies, accessible HTML, CSS Grid and Flexbox layouts, and a persisted dark mode toggle."
     />
-    <title>Ammar Yasser | Full-Stack Developer</title>
+    <meta name="theme-color" content="#0f1418" />
+    <meta property="og:title" content="Ammar Yasser | Frontend Portfolio" />
+    <meta
+      property="og:description"
+      content="A responsive, accessible portfolio focused on clean UI, case studies, and internship-ready frontend craft."
+    />
+    <meta property="og:type" content="website" />
+    <title>Ammar Yasser | Frontend Portfolio</title>
+    <script>
+      (() => {
+        const savedTheme = localStorage.getItem("portfolio-theme");
+        const systemTheme = window.matchMedia("(prefers-color-scheme: light)").matches
+          ? "light"
+          : "dark";
+
+        document.documentElement.dataset.theme = savedTheme || systemTheme;
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header" data-header>
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="Ammar Yasser home">
+          AY<span>.</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-controls="primary-menu"
+          aria-expanded="false"
+          data-menu-toggle
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" id="primary-menu" data-menu>
+          <a href="#about">About</a>
+          <a href="#case-studies">Case studies</a>
+          <a href="#process">Process</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch color theme"
+            aria-pressed="false"
+            title="Switch color theme"
+            data-theme-toggle
+          >
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 4V2m0 20v-2m8-8h2M2 12h2m14.95 6.95 1.42 1.42M3.63 3.63l1.42 1.42m0 13.9-1.42 1.42M20.37 3.63l-1.42 1.42" />
+              <circle cx="12" cy="12" r="4" />
+            </svg>
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 15.31A8 8 0 1 1 8.69 4 6.5 6.5 0 0 0 20 15.31Z" />
+            </svg>
+          </button>
+
+          <a class="button button-small" href="#contact">Contact me</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-pad" id="home">
+        <div class="hero-grid container">
+          <div class="hero-copy">
+            <p class="status-pill">
+              <span aria-hidden="true"></span>
+              Frontend portfolio - internship ready
+            </p>
+
+            <h1>
+              Ammar Yasser
+              <span>builds polished web experiences.</span>
+            </h1>
+
+            <p class="hero-lede">
+              A responsive personal portfolio built with semantic HTML, modern CSS,
+              Flexbox, CSS Grid, accessibility-first details, and a saved color theme.
+            </p>
+
+            <div class="hero-actions" aria-label="Primary actions">
+              <a class="button" href="#case-studies">
+                View case studies
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6" />
+                </svg>
+              </a>
+              <a class="button button-ghost" href="#contact">Start a conversation</a>
+            </div>
+
+            <ul class="social-list" aria-label="Social links">
+              <li><a href="https://github.com/AmmarYasser72" target="_blank" rel="noreferrer">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/ammar-yasser2003" target="_blank" rel="noreferrer">LinkedIn</a></li>
+              <li><a href="mailto:ay109543@gmail.com">Email</a></li>
+            </ul>
+          </div>
+
+          <div class="hero-visual" aria-label="Portrait and portfolio status">
+            <img
+              src="assets/images/ammar-portrait.jpg"
+              alt="Portrait of Ammar Yasser"
+              width="720"
+              height="900"
+              loading="eager"
+            />
+            <div class="floating-note floating-note-top">
+              <strong>3</strong>
+              <span>case studies</span>
+            </div>
+            <div class="floating-note floating-note-bottom">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span>available for internship work</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-marquee" aria-label="Technology stack">
+          <div>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Flexbox</span>
+            <span>Grid</span>
+            <span>Responsive</span>
+            <span>A11y</span>
+            <span>LocalStorage</span>
+            <span>SEO</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Flexbox</span>
+            <span>Grid</span>
+            <span>Responsive</span>
+            <span>A11y</span>
+            <span>LocalStorage</span>
+            <span>SEO</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-pad" id="about">
+        <div class="container split">
+          <div class="section-copy">
+            <p class="section-label">About the build</p>
+            <h2>
+              Same portfolio mood,
+              <span>focused static execution.</span>
+            </h2>
+            <p>
+              This version keeps the dark glass look, glowing teal accents, profile-led hero,
+              project imagery, and smooth section rhythm from the reference portfolio while
+              using only HTML, CSS, and a small JavaScript layer for interaction.
+            </p>
+            <p>
+              The page is intentionally small and complete: visitors can understand the work,
+              compare three case studies, switch themes, and use the contact form without any
+              paid services or private credentials.
+            </p>
+          </div>
+
+          <div class="feature-grid" aria-label="Core requirements">
+            <article>
+              <span>01</span>
+              <h3>Semantic HTML</h3>
+              <p>Landmarks, one clear h1, labelled controls, useful alt text, and real links.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Flexbox and Grid</h3>
+              <p>Flexible rows for navigation and controls, with responsive CSS Grid sections.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Saved theme</h3>
+              <p>The toggle persists in localStorage and respects the visitor's system theme.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>Lighthouse minded</h3>
+              <p>Lean assets, readable contrast, keyboard focus states, and mobile-first layout.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-studies section-pad" id="case-studies">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">Case studies</p>
+            <h2>
+              Three focused builds with
+              <span>clear product value.</span>
+            </h2>
+            <p>
+              Each case study highlights a real workflow, a practical interface challenge,
+              and the frontend decisions that make the experience easier to use.
+            </p>
+          </div>
+
+          <div class="case-grid">
+            <article class="case-card">
+              <a class="case-image" href="https://mind-guard-next-js.vercel.app" target="_blank" rel="noreferrer">
+                <img
+                  src="assets/images/mindguard-nextjs.png"
+                  alt="MindGuard dashboard interface"
+                  width="1200"
+                  height="675"
+                  loading="lazy"
+                />
+              </a>
+              <div class="case-content">
+                <p class="case-kicker">Graduation project</p>
+                <h3>MindGuard NextJS</h3>
+                <p>
+                  A mental health support platform for patient dashboards, doctor monitoring,
+                  wellness analytics, and real-time communication.
+                </p>
+                <dl>
+                  <div>
+                    <dt>Challenge</dt>
+                    <dd>Make clinical and wellness data feel calm, readable, and actionable.</dd>
+                  </div>
+                  <div>
+                    <dt>Result</dt>
+                    <dd>Role-focused dashboards with strong hierarchy and responsive layouts.</dd>
+                  </div>
+                </dl>
+                <ul>
+                  <li>Next.js</li>
+                  <li>TypeScript</li>
+                  <li>Dashboards</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="case-card">
+              <a class="case-image" href="https://event-management-system-3xxa.vercel.app/" target="_blank" rel="noreferrer">
+                <img
+                  src="assets/images/event-management-system.png"
+                  alt="Event management platform interface"
+                  width="1200"
+                  height="675"
+                  loading="lazy"
+                />
+              </a>
+              <div class="case-content">
+                <p class="case-kicker">Full-stack platform</p>
+                <h3>Event Management System</h3>
+                <p>
+                  A booking and operations experience for event discovery, seat selection,
+                  QR tickets, and admin workflows.
+                </p>
+                <dl>
+                  <div>
+                    <dt>Challenge</dt>
+                    <dd>Connect booking tasks with admin management in one reliable flow.</dd>
+                  </div>
+                  <div>
+                    <dt>Result</dt>
+                    <dd>Clear user journeys, practical dashboards, and responsive screens.</dd>
+                  </div>
+                </dl>
+                <ul>
+                  <li>React</li>
+                  <li>Node.js</li>
+                  <li>MongoDB</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="case-card">
+              <a class="case-image" href="https://exclusive-e-commerce-sable.vercel.app/" target="_blank" rel="noreferrer">
+                <img
+                  src="assets/images/exclusive-ecommerce.png"
+                  alt="Exclusive e-commerce storefront interface"
+                  width="1200"
+                  height="675"
+                  loading="lazy"
+                />
+              </a>
+              <div class="case-content">
+                <p class="case-kicker">Commerce UI</p>
+                <h3>Exclusive E-Commerce</h3>
+                <p>
+                  A storefront focused on product discovery, reusable UI components,
+                  cart-friendly browsing, and polished responsive presentation.
+                </p>
+                <dl>
+                  <div>
+                    <dt>Challenge</dt>
+                    <dd>Keep commerce content scannable across product cards and detail views.</dd>
+                  </div>
+                  <div>
+                    <dt>Result</dt>
+                    <dd>A fast storefront layout with consistent spacing and clear actions.</dd>
+                  </div>
+                </dl>
+                <ul>
+                  <li>Next.js</li>
+                  <li>Tailwind</li>
+                  <li>Storefront</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="process section-pad" id="process">
+        <div class="container process-grid">
+          <div class="section-copy">
+            <p class="section-label">Build standard</p>
+            <h2>
+              A small version,
+              <span>finished properly.</span>
+            </h2>
+            <p>
+              The assignment asks for one reliable portfolio flow. This page prioritizes
+              structure, fast loading, keyboard access, strong contrast, and responsive behavior
+              before extra decoration.
+            </p>
+          </div>
+
+          <ol class="quality-list">
+            <li>
+              <strong>Mobile-first layout</strong>
+              <span>Sections stack cleanly first, then expand into wider grids on larger screens.</span>
+            </li>
+            <li>
+              <strong>Accessible controls</strong>
+              <span>Buttons, links, form inputs, and navigation have labels and visible focus states.</span>
+            </li>
+            <li>
+              <strong>Theme persistence</strong>
+              <span>The color mode is saved locally and falls back to the system preference.</span>
+            </li>
+            <li>
+              <strong>Submission-ready docs</strong>
+              <span>The README includes setup steps, Lighthouse notes, deployment notes, and reflection.</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">Contact</p>
+            <h2>
+              Let us build
+              <span>something useful.</span>
+            </h2>
+            <p>
+              Send a short note about the internship, project, or frontend task you want to discuss.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <form class="contact-form" novalidate data-contact-form>
+              <div class="field-group">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required />
+              </div>
+
+              <div class="field-group">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+              </div>
+
+              <div class="field-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+
+              <button class="button form-submit" type="submit">
+                Send message
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m4 12 15-7-7 15-2-6-6-2Z" />
+                </svg>
+              </button>
+
+              <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+            </form>
+
+            <aside class="contact-card" aria-label="Contact information">
+              <h3>Contact information</h3>
+              <a href="mailto:ay109543@gmail.com">ay109543@gmail.com</a>
+              <a href="tel:+201000463804">+20 1000463804</a>
+              <span>Alexandria, Egypt</span>
+              <p>
+                Open to frontend, full-stack, and internship opportunities where clean interfaces
+                and reliable implementation matter.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand" href="#home" aria-label="Back to top">
+          AY<span>.</span>
+        </a>
+        <p>Copyright <span data-year></span> Ammar Yasser. All rights reserved.</p>
+        <a href="https://github.com/AmmarYasser72" target="_blank" rel="noreferrer">GitHub repo</a>
+      </div>
+    </footer>
   </body>
 </html>
