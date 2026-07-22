@@ -1064,6 +1064,14 @@ html[data-theme="light"] .form-status.is-error {
     max-width: 320px;
   }
 
+  .hero-grid {
+    justify-items: start;
+  }
+
+  .hero-visual {
+    margin-inline: 0;
+  }
+
   .hero h1 {
     font-size: 2.44rem;
     line-height: 1.04;
