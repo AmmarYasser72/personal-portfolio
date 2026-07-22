@@ -4,9 +4,10 @@ Static personal portfolio for Ammar Yasser, built for the HTML, CSS, responsive 
 
 ## Links
 
-- Live URL: add the Netlify or Vercel deployment URL here after publishing
-- GitHub repo: add the repository URL here after pushing
-- Lighthouse result: add the mobile Lighthouse screenshot in `reports/` after running the audit
+- Live URL: pending deployment from Netlify or Vercel
+- GitHub repo: pending push to the final internship repository
+- Lighthouse screenshot: `reports/lighthouse-mobile-summary.png`
+- Lighthouse HTML report: `reports/lighthouse-mobile-full.report.html`
 
 ## Features
 
@@ -46,6 +47,13 @@ This project is static, so it can be deployed by dragging the project folder int
 
 No build command is required. Use the project root as the publish directory.
 
+Vercel CLI was available locally, but no Vercel credentials were logged in on this machine. To publish with Vercel:
+
+```bash
+vercel login
+vercel --prod
+```
+
 ## Lighthouse Target
 
 The target is 90 or higher on mobile for:
@@ -56,6 +64,15 @@ The target is 90 or higher on mobile for:
 - SEO
 
 Run Lighthouse against the deployed URL or the local server and save the report screenshot in the `reports` folder before submission.
+
+Latest local mobile Lighthouse run:
+
+- Performance: 100
+- Accessibility: 100
+- Best Practices: 100
+- SEO: 100
+
+Report files are saved in `reports/`.
 
 ## Reflection
 
